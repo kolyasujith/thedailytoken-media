@@ -1,0 +1,17 @@
+OpenAI just let AI agents loose on Mazda's car designs.
+
+OpenAI's engineers built Mazda's design and simulation rules into Codex skills. Its Astra agent then reshaped parts, meshed them and ran crash and airflow simulations by itself.
+
+The best crash part it found absorbed nearly twice the energy of the starting shape, while weighing less.
+
+Four teams of four agents, sharing notes on a message board, found a 2017 Mazda CX-5 shape with an estimated 9.3% less drag.
+
+The catch: every result is from simulation, not a real car. And one nose-panel tweak cut local energy loss by 12.8% but made the whole car's drag worse.
+
+Would you trust an AI agent to design the car you drive? 👇
+
+Source: OpenAI (openai.com), Dec 9, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #openai #mazda #aiagents #codex #automotive #engineering #ainews #technews #futureofwork

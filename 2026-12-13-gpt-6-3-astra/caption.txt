@@ -1,0 +1,17 @@
+OpenAI just released GPT-6.3 Astra, and it can stay on one task for up to a day.
+
+The new flagship can perceive motion and sound directly for the first time, instead of reading transcripts. It can also revisit parts of a long video at a higher frame rate.
+
+A new persistent mode in Codex and the API keeps it working on a single problem for hours, up to 24. In that mode it scored 78.5% on hard open math research problems, up from 67.3%.
+
+It's rolling out in ChatGPT and Codex for paid plans, with 3x the usage limits of GPT-6.2 Astra for Plus, Pro and Business. API prices are unchanged: $8 in, $40 out per million tokens.
+
+The catch: the benchmark wins are OpenAI's own comparisons. And OpenAI rates the model Critical for cybersecurity under its own safety framework, the same as the last version.
+
+Would you let an AI work on something for 24 hours without checking in? 👇
+
+Source: OpenAI (openai.com), Dec 11, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #openai #chatgpt #gpt6 #codex #aiagents #llm #ainews #technews #futureofwork

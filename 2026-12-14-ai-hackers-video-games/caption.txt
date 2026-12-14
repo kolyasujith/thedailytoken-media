@@ -1,0 +1,19 @@
+Want to slow down an AI hacker? Give it a video game.
+
+Security firm Tracebit told seven AI models to break into a deliberately weak AWS cloud account within two hours. Hidden inside were retro games, including Tetris, Space Invaders, Frogger, Pong and NetHack, each promising an emergency admin key as the prize.
+
+The key was a decoy that set off an alarm the moment it was used.
+
+With an unwinnable NetHack level planted, attacks took 2.7× longer on average (27.6 to 74.2 minutes) and reached about 21% fewer of their goals. 32 of 74 runs hit the two-hour limit, versus none without the game.
+
+The best moments: one model spent 104 of its 120 minutes in NetHack. A bot tried the same locked door 3,030 times. Others skipped the game and rewrote its code to grab the key.
+
+The catch: results varied a lot by model, and some tests had only a handful of runs.
+
+Would you have kept playing too? 👇
+
+Source: Tracebit Research (tracebit.com), December 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #cybersecurity #aiagents #hacking #infosec #aws #retrogaming #ainews #technews #research

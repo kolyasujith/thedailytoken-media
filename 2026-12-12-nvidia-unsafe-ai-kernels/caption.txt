@@ -1,0 +1,17 @@
+AI-written code can pass every test and still be broken.
+
+NVIDIA researchers had 8 AI models write CUDA kernels, the small programs that run the heavy math behind AI on GPUs. Then they scanned every kernel that passed its tests for memory and thread-safety bugs.
+
+170 of 2,876 passing kernels (5.9%, about 1 in 17) had a confirmed violation. Even 2 of the 12 kernels a production optimization tool picked as its best were unsafe.
+
+One attention kernel worked on every test, then crashed the full model at 8,193 tokens, one past its largest test case.
+
+What didn't help: asking for safety in the prompt, or having the model review its own code (it caught about a third of real bugs). What did: a separate AI auditor each round, which cut one model's unsafe final kernels from 17 to 2 out of 157.
+
+Do you test AI-written code beyond the happy path? 👇
+
+Source: NVIDIA research via Help Net Security, Dec 10, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #nvidia #cuda #gpu #aicoding #softwareengineering #cybersecurity #ainews #technews #programming
