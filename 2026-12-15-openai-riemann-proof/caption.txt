@@ -1,0 +1,15 @@
+OpenAI says an AI has proved one of math's most famous unsolved problems.
+
+On Dec 12, OpenAI released 12 AI-written math manuscripts. One is a roughly 150-page proof of the extended Riemann hypothesis, which would also settle the original Riemann hypothesis, open since 1859. Others claim the abc conjecture and Schanuel's conjecture.
+
+The proof ships as Lean code, a language computers can check step by step. Waterloo mathematician Michael Rubinstein reports that all 1,083 files compiled and every check passed. MIT's Andrew Sutherland ran his own checks, and they passed too.
+
+The catch: those checks only show the Lean statements follow from Lean's axioms. Whether the code states the problem exactly right is a separate question. And mathematicians say a problem isn't solved until humans can follow the proof. One professor, Abhishek Saha, called it "a psychedelic dream conjured up by a superhuman AI."
+
+If a computer verifies a proof no human understands, does it count? 👇
+
+Sources: OpenAI (github.com/openai/math), Michael Rubinstein (uwaterloo.ca), Dec 12, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #openai #math #mathematics #riemannhypothesis #lean #science #ainews #technews #research
