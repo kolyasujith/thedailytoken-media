@@ -1,0 +1,19 @@
+You speak, and ChatGPT runs your Mac.
+
+OpenAI just launched Skydive in the ChatGPT desktop app for macOS. Tell it what you want, by talking or typing, and it sees your screen, clicks, types and moves between apps in real time.
+
+OpenAI says it's over 10× faster than ChatGPT's earlier computer use. In its fastest mode it can click up to 300 times a minute. "We are now faster than the keyboard and mouse," one of its engineers told TechCrunch.
+
+Accessibility drove a lot of it. In the demo, a writer with muscular dystrophy edited video using only his voice.
+
+You can take over at any time. Move the mouse and you're back in control, or press Escape twice to end the session. OpenAI also built a new real-time safety system, since checking each step the usual way would be too slow.
+
+It's rolling out to Pro users outside the EEA, UK and Switzerland, and to Business Premium users everywhere. Windows support is coming soon.
+
+Would you let AI drive your computer? 👇
+
+Sources: OpenAI, TechCrunch, Dec 14, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #openai #chatgpt #skydive #aiagents #mac #accessibility #ainews #technews #productivity
