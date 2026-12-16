@@ -1,0 +1,15 @@
+Meta kept rival AI agents off WhatsApp. The UK just told it to stop.
+
+On Dec 14, the Competition and Markets Authority stepped in. Meta now has to let third-party AI assistants and agents message UK WhatsApp users, on terms and fees no worse than other businesses got on the WhatsApp Business Platform on Dec 8.
+
+The regulator opened its investigation on Dec 9. It's looking at whether Meta is abusing a dominant position by keeping rival agents away from their users while its own Meta AI and Muse are "readily accessible and prominent." If you use WhatsApp in the UK, that's who decides which AI can talk to you. The regulator says blocking rivals risks hurting the market for AI agents at a critical moment of launch and adoption.
+
+The EU ordered Meta to stop blocking rival chatbots on WhatsApp back in June. Nothing's been proven yet. The CMA says it hasn't found any law-breaking, and the order stays in place while it investigates.
+
+Should the company that owns your chat app get to pick your AI? 👇
+
+Sources: UK CMA (gov.uk), Engadget, Dec 14, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #whatsapp #meta #aiagents #competition #uk #techpolicy #ainews #technews #antitrust

@@ -1,0 +1,15 @@
+Gemini now reads your inbox every morning and acts on it. It's free.
+
+A new Agent tab in the Gemini app keeps your questions, plans and background tasks in one ongoing conversation. Each morning it sends a rundown of your priorities, schedule clashes and important inbox and calendar updates, then stays quiet unless something is urgent, like an unpaid invoice or a double-booking.
+
+Then it gets to work. It can draft replies, research prices, watch for deals and, in some countries, call businesses for quotes, across Gmail, Calendar, Drive and the web. You still have the last word. Sending a message or making a purchase needs your OK, and background web tasks run in isolated virtual machines.
+
+It's free for eligible users in the US, Canada, Australia and South Korea, on phone, web, Mac and Windows, with more countries early next year. Google also upgraded Gemini Live with a new Gemini 4 Live model that keeps tasks running after you hang up.
+
+Would you let an AI read your inbox every morning? 👇
+
+Source: Google (blog.google), Dec 14, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #google #gemini #aiagents #productivity #gmail #tech #ainews #technews #futureofwork

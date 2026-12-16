@@ -1,0 +1,15 @@
+South Korea just made AI agents free for all 52 million of its citizens.
+
+The government service, called AI for All, went live on Dec 15. It runs three state-backed agents: SK Telecom's works over a plain phone call or text, Kakao's lives inside KakaoTalk, and KT's covers areas like property, finance, schooling and welfare.
+
+They can book KTX trains, edit documents and issue government certificates. Everyday chat and public-service tasks are free with no cap, and Seoul has budgeted 250 billion won (about $187 million) for next year, with funding planned through 2030. 51 companies are taking part.
+
+It isn't perfect yet. By the companies' own tests the agents score about 90% of the free versions of ChatGPT and Claude, and two of them stumbled under launch-day traffic before recovering in about 30 minutes. Until Dec 30 it's officially a public trial.
+
+Should your government give you a free AI agent? 👇
+
+Source: The Deep Dive, Korea Times reporting, Dec 15, 2026
+
+Follow @thedailytoken.ai for daily AI news.
+
+#ai #artificialintelligence #southkorea #aiagents #govtech #kakao #sktelecom #publicservice #ainews #technews #futureofwork
