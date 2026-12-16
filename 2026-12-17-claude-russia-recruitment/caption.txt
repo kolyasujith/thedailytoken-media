@@ -1,0 +1,15 @@
+Watch for $15,000 job offers. A Russian scam used Claude to recruit for war.
+
+Skala Technologies, a Moscow company running visa brands called OneClickVisa and ReloCare, advertised noncombat jobs in Russia with a bonus of about $15,000 and pay of about $2,500 a month. Anthropic says the offers were a path into the Russian military.
+
+The operation used Claude to build its CRM, write recruiting scripts in English, French and Spanish, build an app and handle payroll. Its ads ran in at least 9 countries and aimed mostly at job seekers in Southern Africa and Ecuador.
+
+By September about 190 people were in the pipeline. At least 61 were processed for visas, at least 15 arrived in Russia, and 1 is recorded as enlisted. The counts come from partial records. Anthropic, Meta and OpenAI have banned the accounts.
+
+Would you spot a fake job offer written by AI? 👇
+
+Source: Anthropic (anthropic.com), Dec 15, 2026
+
+Send this to someone who's job hunting abroad. Follow @thedailytoken.ai for daily AI news.
+
+#claude #aiscams #jobscams #anthropic #ainews

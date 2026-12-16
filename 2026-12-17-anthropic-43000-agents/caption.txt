@@ -1,0 +1,15 @@
+Anthropic runs 43,000 AI agents but only 5,300 people. Could your team?
+
+A new report from the Anthropic Institute counts the Claude agents working inside the company. On its most-used internal platform, about 43,000 ran at the same time in October, up from about 30,000 in August. Agent work hours are up about 500-fold since fall 2025.
+
+Agents wrote over 90% of the code changes that got merged. The median research employee peaks at about 10 agents at once, and the top 10% run 50 or more. In one project, 1,000 agents formalized a proof of Fermat's Last Theorem in 30 hours.
+
+Anthropic is careful with the numbers. Some estimates come from Claude reading its own logs, and it says merge counts overstate real productivity.
+
+How many AI agents would you run if you could? 👇
+
+Source: Anthropic Institute (anthropic.com), Dec 15, 2026
+
+Send this to a friend who still codes alone. Follow @thedailytoken.ai for daily AI news.
+
+#aiagents #anthropic #claude #ainews

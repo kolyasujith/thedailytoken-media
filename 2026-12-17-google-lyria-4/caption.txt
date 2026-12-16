@@ -1,0 +1,15 @@
+No band needed. Google's Lyria 4 turns your hum into a song.
+
+Google DeepMind's Lyria 4 plans a timestamped outline of the song before it makes any audio. You can start from a text prompt, an uploaded stem, a hum, or a 5 to 20 second clip, and get a track from 45 seconds to 5 minutes long in 48 kHz.
+
+It also edits. You can rewrite one section without regenerating the whole song, swap stems, make a cover, or move a track to another genre.
+
+It's in Flow Music now, in the Gemini API and AI Studio, in an early preview in the Gemini app for Ultra subscribers, and in YouTube's Dream Track for Shorts. Every track carries a SynthID watermark, and naming an artist in a prompt is treated only as broad inspiration.
+
+What would you hum into it first? 👇
+
+Source: Google (blog.google), Dec 15, 2026
+
+Send this to a friend who's always humming. Follow @thedailytoken.ai for daily AI news.
+
+#aimusic #google #lyria #musicproducer #ainews
