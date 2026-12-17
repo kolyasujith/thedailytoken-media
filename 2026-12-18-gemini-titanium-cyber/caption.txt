@@ -1,0 +1,17 @@
+Google's Gemini Titanium found 140 hidden Chrome bugs you never saw.
+
+Gemini Titanium is Google's new cybersecurity model. It looks for flaws in software, writes the patches, reverse engineers code and runs simulated attacks for security teams.
+
+Chrome's security team pointed it at Chromium's code. It found 140 vulnerabilities nobody knew about, 5x more verified bugs than competing models, by Google's count. In a test with Wiz, it found a route to unauthenticated cloud access in 15 minutes. 370 earlier agent-hours had found nothing critical there.
+
+Five outside research groups got it for 48 hours and reported more than 100 zero-days, now going through responsible disclosure.
+
+You can't sign up for it. Access goes through Google's vetted Fairwind Beacon program for critical infrastructure, allied governments and approved security firms. Most of these numbers come from Google and its partners.
+
+Should a model this good at hacking be public at all? 👇
+
+Source: Google (blog.google), Dec 16, 2026
+
+Send this to the friend who never updates Chrome. Follow @thedailytoken.ai for daily AI news.
+
+#gemini #cybersecurity #google #chrome #ainews

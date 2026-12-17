@@ -1,0 +1,15 @@
+4 states just sued OpenAI to stop your next ChatGPT until it's proven safe.
+
+Rhode Island, Kentucky, New Mexico and New Hampshire filed suit in federal court against 10 AI companies, including OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Alibaba, Moonshot AI and Z.ai.
+
+They're asking the court to halt the training and release of new high-risk AI until independent checks show it's reasonably safe. They also want court-approved monitors paid for by the companies, public reports of safety incidents and near misses, at least 10% of computing power for safety research, and protection for whistleblowers.
+
+The suit seeks no fines. It argues frontier AI is an abnormally dangerous activity and a public nuisance. A faster injunction request targets OpenAI, Anthropic, Google, SpaceX and Meta.
+
+Should courts get a say before the next big model ships? 👇
+
+Source: Rhode Island Attorney General (riag.ri.gov), Dec 16, 2026
+
+Send this to a friend who uses ChatGPT daily. Follow @thedailytoken.ai for daily AI news.
+
+#openai #aisafety #chatgpt #ailaw #ainews
