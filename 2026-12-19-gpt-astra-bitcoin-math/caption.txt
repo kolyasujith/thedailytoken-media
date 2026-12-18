@@ -1,0 +1,17 @@
+GPT-6.3 attacked Bitcoin's math. Your wallet is still safe.
+
+Kaiyi Zhang, a mathematician at Tsinghua University, used OpenAI's GPT-6.3 Astra through Codex, with 32 subagents on a $200 a month Pro plan. He pointed it at the elliptic-curve discrete log problem, the math that stops anyone from working backward from a Bitcoin public key to its private key.
+
+It came back with a new method whose workload grows more slowly as keys get bigger. Lean, a proof-checking program, verified it. Codex hit the goal in 3 hours 33 minutes and had a full draft at 5 hours 42 minutes.
+
+Here's why nobody's coins moved. For a 256-bit key, Zhang estimates about 2^151 operations. The standard attack needs about 2^128, so the old method is still roughly 8.4 million times faster. Cryptographer Eike Kiltz posted an improvement with Astra too, and says it's still impractical against Bitcoin.
+
+The paper is a preprint. It says no part of it has yet been both checked and understood by a human.
+
+Should AI labs let models do this kind of math at all? 👇
+
+Source: The Neuron (theneuron.ai), Dec 17, 2026
+
+Send this to the friend who holds Bitcoin. Follow @thedailytoken.ai for daily AI news.
+
+#bitcoin #chatgpt #openai #cryptography #ainews

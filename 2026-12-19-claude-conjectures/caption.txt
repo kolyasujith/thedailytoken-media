@@ -1,0 +1,15 @@
+Anthropic will pay up to $100M to test what Claude discovered. Could your lab?
+
+Anthropic's biology team ran thousands of Claude agents on public genomics and protein data for about two months. They turned tens of thousands of candidates into a public catalog called Claude Conjectures, each one refined by human scientists.
+
+Some are strange. Hummingbirds that may lack killer T cells. Genetic codes that read eight letters at a time instead of three. A new family of shark smell receptors. Natural gene editors that could become medical tools.
+
+None of it is proven. Anthropic's lab has early evidence for 4, and it says some will be wrong. So it's offering grants of $120,000 cash plus $100,000 in Claude credits per project, up to $100M in total, to academic and nonprofit labs. Results, including failures, must be shared within 6 months.
+
+Which one would you test first? 👇
+
+Source: Anthropic (anthropic.com), Dec 17, 2026
+
+Send this to a friend in a biology lab. Follow @thedailytoken.ai for daily AI news.
+
+#claude #anthropic #biology #aiscience #ainews

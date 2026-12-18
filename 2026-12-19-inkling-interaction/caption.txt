@@ -1,0 +1,17 @@
+Don't type. Thinking Machines' new AI assistant watches your screen and talks back.
+
+Thinking Machines Lab released Inkling Interaction, a model that listens, watches video or your screen, and speaks at the same time. You can cut in mid-sentence, and it can speak up or stay quiet depending on what's happening.
+
+While it talks, it can split off side tasks like searching, building or calling tools, and bring the results back without pausing. It answers in about 0.55 seconds and can translate live. Its company-reported scores edge out Gemini 4 Live on a speech benchmark.
+
+The lab is upfront about limits. It samples video at 1 frame per second, so it can miss fast motion. It can lose track over long chains of tool calls.
+
+There's a free playground for adults in the US, up to 15 sessions a day of 6 minutes each, with the camera off by default. API access is a waitlist for now.
+
+Would you let an AI watch your screen while you work? 👇
+
+Source: Thinking Machines Lab (thinkingmachines.ai), Dec 17, 2026
+
+Send this to a friend who hates typing. Follow @thedailytoken.ai for daily AI news.
+
+#aiassistant #thinkingmachines #voiceai #aitools #ainews
