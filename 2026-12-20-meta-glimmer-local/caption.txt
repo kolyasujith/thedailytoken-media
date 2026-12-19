@@ -1,0 +1,15 @@
+Meta's free Glimmer 1.5 runs on your gaming PC, no cloud needed.
+
+Meta released Muse Glimmer 1.5, an open model with 30 billion parameters under the Apache 2.0 license. You can download it from Hugging Face and run it with llama.cpp, vLLM or Meta's own muse-inference.
+
+You'll need a 24GB graphics card like an RTX 4090 or RX 7900 XTX, or a Mac with an M4 or M5 chip and 32GB of memory, running a 4-bit version. On 24GB it handles 512,000 tokens of context, and up to 1 million on a 32GB card.
+
+Artificial Analysis ranks it first among open models under 50B parameters, ahead of much larger models like Mistral Large 4, with big gains in agentic coding. Its weak spot is facts. It declines 51% of the hardest knowledge questions, which cut its hallucination rate from 84% to 34%.
+
+Would you run your own AI at home? 👇
+
+Source: The Decoder (the-decoder.com), Dec 19, 2026
+
+Send this to a friend with an RTX 4090. Follow @thedailytoken.ai for daily AI news.
+
+#localai #metaai #opensourceai #llm #ainews

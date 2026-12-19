@@ -1,0 +1,15 @@
+Google DeepMind's AI safety lead quit. He says we have 3-12 months.
+
+That's how long he thinks we can still read what AI is thinking. Neel Nanda ran Google DeepMind's interpretability team, the people who look inside models to understand how they reach answers. He announced his resignation on X.
+
+His warning is about chain-of-thought, the step-by-step reasoning models write out before they answer. Right now researchers can read it and catch problems. "I'd guess we have 3-12 months of safety via reading the chain-of-thought left," he wrote, because smarter models do more of their reasoning internally.
+
+He thinks AGI could arrive as early as 2027 and wants governments to step in, since labs don't trust each other and feel pressure to win. "We urgently need to slow AI development and speed up safety." He's joining METR, which tests frontier models for dangerous abilities.
+
+Do you think AI is moving too fast? 👇
+
+Source: The Decoder (the-decoder.com), Dec 19, 2026
+
+Send this to the friend who says AI is just autocomplete. Follow @thedailytoken.ai for daily AI news.
+
+#aisafety #deepmind #agi #google #ainews

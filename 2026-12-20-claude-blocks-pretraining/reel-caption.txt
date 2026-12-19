@@ -1,0 +1,17 @@
+Claude will stop helping you pretrain AI models. Anthropic's own labs keep full access.
+
+Starting with the next Opus model, Claude will refuse research on pretraining large language models: training data, tokenizers, model architectures, optimizers and scaling, at any size. When a request is blocked, Anthropic's apps quietly hand it to an older Claude model, and API developers can opt into the same fallback.
+
+Everyday coding and machine learning outside LLMs, like fraud detection or recommendations, aren't affected. Most reinforcement learning and GPU kernel work isn't blocked yet, but Anthropic expects future limits may include RL.
+
+The reason, per co-founder Sam McCandlish: AI can now find "compute multipliers" fast, tricks that cut the chips needed to train a model, and those ideas spread easily. Critics point out the double standard, since Anthropic's internal models have no such limits.
+
+Fair safety rule or a moat? 👇
+
+Source: Anthropic (anthropic.com), Dec 18, 2026
+
+Send this to a friend who trains models. Follow @thedailytoken.ai for daily AI news.
+
+Music: "Raving Energy" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+#claude #anthropic #airesearch #llm #ainews
