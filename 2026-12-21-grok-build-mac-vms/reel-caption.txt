@@ -1,0 +1,17 @@
+Grok builds your iPhone app without a Mac. Still no App Store.
+
+xAI's Grok Build gave its cloud coding agents their own Macs. Each agent gets a dedicated Apple silicon virtual machine running macOS Tahoe 26, with Xcode 27.2 and the iOS Simulator preinstalled.
+
+The agents can compile an app, test it in the Simulator, and attach screenshots and screen recordings to the pull request. You can also take remote control of the virtual Mac, and it works for iPhone, iPad, Mac and Apple Watch apps. Linux agents got hardware-accelerated Android emulation in the same update.
+
+There are limits. It's in beta and needs a Cloud Agents plan. Testing in the Simulator needs no Apple account, but it doesn't get around Apple's signing and App Store rules, so shipping still goes through Apple.
+
+Would you build an app you've never run on your own phone? 👇
+
+Source: Digital Trends (digitaltrends.com), Dec 19, 2026
+
+Send this to a friend with an app idea and no Mac. Follow @thedailytoken.ai for daily AI news.
+
+Music: "Funk Game Loop" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+#grok #xai #iosdev #aicoding #ainews

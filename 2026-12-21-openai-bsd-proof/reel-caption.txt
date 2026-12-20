@@ -1,0 +1,17 @@
+OpenAI's secret model cracked part of a $1M problem you can't verify yet.
+
+OpenAI says an unreleased internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture for elliptic curves over the rationals. BSD is one of the seven Millennium Prize Problems, each carrying a $1 million prize.
+
+The main manuscript runs about 900 pages, and OpenAI posted 23,600 Lean files, code that a proof checker can verify line by line. Companion papers cover related results, including the full formula over function fields.
+
+It's not settled. No outside mathematician has checked it yet, the full conjecture's leading term is still open, and OpenAI's own repository calls the manuscripts raw research data. The Clay Institute requires publication and about two years of scrutiny before any prize.
+
+Should AI-made proofs count if no human understands them? 👇
+
+Source: The Next Web (thenextweb.com), Dec 20, 2026
+
+Send this to the friend who hated math class. Follow @thedailytoken.ai for daily AI news.
+
+Music: "Hyperfun" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+#openai #aimath #mathematics #millenniumprize #ainews
